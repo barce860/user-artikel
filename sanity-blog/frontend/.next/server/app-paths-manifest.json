@@ -1,0 +1,6 @@
+{
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js",
+  "/create-article/page": "app/create-article/page.js",
+  "/(site)/(auth)/sign-in/page": "app/(site)/(auth)/sign-in/page.js"
+}
